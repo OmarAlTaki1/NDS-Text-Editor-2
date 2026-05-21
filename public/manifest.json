@@ -1,0 +1,9 @@
+{
+  "name": "NDS Text Editor",
+  "short_name": "NDS Editor",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#121212",
+  "theme_color": "#121212",
+  "description": "High-performance client-side editor for Dragon Ball Kai Ultimate Butoden."
+}
